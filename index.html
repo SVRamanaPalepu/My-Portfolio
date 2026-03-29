@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scroll Event</title>
+    <style>
+        body { height: 2000px; } /* Make scrollable */
+    </style>
+</head>
+<body>
+    <h1>Scroll down to see event in console</h1>
+
+    <script>
+    window.addEventListener("scroll", () => {
+        console.log("Scrolled to:", window.scrollY);
+    });
+    </script>
+</body>
+</html>
